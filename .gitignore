@@ -1,0 +1,35 @@
+# Proprietary original Rozmovlyalka files & third-party voicebanks (NOT distributed)
+original/
+voices/
+dist/
+
+# Local scratch, renders, archives, & shortcuts
+1/
+scratch/
+test_results/
+tools/.gui_settings.json
+*.lnk
+*.zip
+*.7z
+*.rar
+
+# Audio & compiled binaries
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.exe
+*.dll
+*.nvb
+*.ddb
+*.ddi
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
